@@ -68,4 +68,3 @@ export function createOpsMcpServer(local = false): McpServer {
 
   return server;
 }
-

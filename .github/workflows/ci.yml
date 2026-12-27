@@ -21,3 +21,9 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - run: node scripts/check-dashboard.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dashboard
+          path: screenshots/*.png
+          retention-days: 7
