@@ -4,6 +4,10 @@
 
 OpsPulse checks public TensorPass services, releases, and builds. It is an independent project built with [AI Connect](https://github.com/tensorpass/aiconnect).
 
+![OpsPulse dashboard with live service checks and the AI Connect panel](docs/desktop.png)
+
+[View the mobile layout](docs/mobile.png)
+
 ## Try it without an account
 
 1. Select **Compare releases** to check package versions and download sizes.
