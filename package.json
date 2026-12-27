@@ -1,0 +1,35 @@
+{
+  "name": "aiconnect-ops-console",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Live TensorPass Platform & Release Telemetry Console powered by @tensorpass/aiconnect and Streamable HTTP MCP.",
+  "scripts": {
+    "dev": "vite --port 4610 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"server/**/*.test.ts\"",
+    "start": "node server/start.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "@tensorpass/aiconnect": "0.1.27",
+    "@tensorpass/aiconnect-design": "0.1.27",
+    "@tensorpass/aiconnect-react": "0.1.27",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.4",
+    "wrangler": "^4.177.0"
+  }
+}

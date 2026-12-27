@@ -1,0 +1,14 @@
+{
+  "name": "opspulse",
+  "main": "server/worker.ts",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./dist" },
+  "ratelimits": [{
+    "name": "REQUESTS",
+    "namespace_id": "751941",
+    "simple": { "limit": 90, "period": 60 }
+  }]
+}
